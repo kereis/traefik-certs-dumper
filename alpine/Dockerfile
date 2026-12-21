@@ -1,6 +1,6 @@
 FROM ldez/traefik-certs-dumper:v2.11.4 AS traefik-certs-dumper
 
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 RUN \
     apk update && \
